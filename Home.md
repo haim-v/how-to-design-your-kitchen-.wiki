@@ -1,4 +1,4 @@
-Welcome to the how-to-design-your-kitchen- wiki!
+![kitchen](http://kitchenpt.com/product/model-classic-kitchen-christmas-tree/)Welcome to the how-to-design-your-kitchen- wiki!
 
 # 6 ways to improve your kitchen
 The kitchen is the part of the house where you have to spend most of your time and this is the reason most of the people are inspired by the dream [kitchen](kitchenpt.com). Details, layouts and even materials are very important to consider when you are looking forward to changing the design of your kitchen. 
